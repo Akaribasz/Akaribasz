@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Luiz Ribas (Akaribasz)
+# 👋 Hi, I'm Luiz Ribas
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-007ACC?style=for-the-badge&logo=security&logoColor=white)
